@@ -8,9 +8,9 @@ While the majority of questions should relate specifically to the guests' unique
 * What lessons can we learn here in school rather than learn the hard way in the real world?
 * What kind of people do you like (and not like) to work with?
 * Is there any particular advice you've received that has made a big difference in your life?
-* What's the biggest misconception that startups have when X?
+* What is the biggest misconception that startups have when X?
 * Is there a question you ask companies or practitioners whose answer is particularly revealing?
-* What's your relationship to technology?
+* What is your relationship to technology?
 * Was there any inspiration behind the design of X?
 * What was the role of technology in building and differentiating X?
 * What was the hardest part of X?
