@@ -1,0 +1,25 @@
+While the majority of questions should relate specifically to the guests' unique experiences and pertain to the weeks' themes, the following general questions can be asked of most guests:
+
+* What convinced you to get started on your current project or venture?
+* How do you invent or discover your new ideas?
+* How do you build and launch new projects quickly? 
+* What are some of the funniest or most dramatic stories from X?
+* What aspects of being an entrepreneur, artist, etc. have been easier/harder than you would have expected?
+* What lessons can we learn here in school rather than learn the hard way in the real world?
+* What kind of people do you like (and not like) to work with?
+* Is there any particular advice you've received that has made a big difference in your life?
+* What's the biggest misconception that startups have when X?
+* Is there a question you ask companies or practitioners whose answer is particularly revealing?
+* What's your relationship to technology?
+* Was there any inspiration behind the design of X?
+* What was the role of technology in building and differentiating X?
+* What was the hardest part of X?
+* How do you go about framing problems/opportunities (e.g., the "how might we" design thinking approach)?
+* Do you use any particular methodologies (e.g., IDEO's "tangible as quickly as possible")?
+* How did you end up have X role at Y company?
+* What role have mentors played in your career?
+* If you could do something in your startup or life over again, what would it be?
+* We are creating new products this semester as part of Company or Startup Projects. What's the best way to make progress on a new product within a one-semester timeframe?
+* If you could give your younger self any advice what would it be?
+* Are there particular areas of technology you'd like to see more research in?
+* When did you know you had achieved product/market fit, and how did your experience change before and after?
