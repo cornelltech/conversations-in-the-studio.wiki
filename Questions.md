@@ -1,4 +1,4 @@
-While the majority of questions should relate specifically to the guests' unique experiences and pertain to the weeks' themes, the following general questions can be asked of most guests:
+While the majority of questions should relate specifically to the unique experiences of each guest and to the theme of the week, the following general questions can be asked of most guests:
 
 * What convinced you to get started on your current project or venture?
 * How do you invent or discover your new ideas?
