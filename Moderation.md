@@ -1,0 +1,21 @@
+Moderating teams should generally follow the advice below to help ensure a successful Conversation:
+
+* Everyone on the team should plan to speak at least once. One simple strategy is for everyone to come prepared with a few "go-to" questions and to take turns asking questions. However, in practice, the questioning does not always go as planned, so be mindful of each other's participation and share the opportunity to participate. 
+
+* If anyone thinks of a new question or followup question during the Conversation that is better than their prepared questions, change to the new question. Try to keep the conversation natural and connected rather than a sequence of unrelated questions. If there is an opportunity to ask a fantastic followup question, take that opportunity rather than waiting for "your turn".
+
+* One person on the team should volunteer to introduce the guest. This introduction does not have to be long or comprehensive, and the introducer can ask the guest to introduce themselves. The introducer should warm up the guest before the team launches into questions, for example, "Welcome everyone to Conversations in the Studio with our special guest, X. X is Y from Z. We're really excited to have you, X!" Give the guest a chance to say they are "happy to be here" before having to answer a hard question. 
+
+* One person on the team should volunteer to be the MC. The MC is responsible for calling on teammates and audience members who have their hands raised to ask questions. The MC is also responsible for keeping the conversation going, and should always be prepared with a question should no one else have one.
+
+* One person on the team should volunteer to be the first person to share a takeaway during that segment of the Conversation. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share.
+
+* The team should wait in the "open" Green Room in the Studio about 10 minutes before the Conversation. The instructor will meet the guest at the front door, escort the guest to the Green Room, and introduce the guest to the team. The guest and team will hang out in the Green Room before heading on stage.
+
+* While moderating, do NOT turn off the microphone. Having said that, everyone will turn off the microphone. Therefore, when someone hands you the microphone, always make sure that it is on.
+
+* When there are about ten minutes left of the Conversation, the MC should tell the audience that it is almost time to share takeaways, and should explain to the guest what this means. The MC should first call on their teammate who volunteered to share first, next the audience plant who volunteered to share second, and then other teammates and audience members.
+
+* Near the end of the Conversation, someone on the team should present a token of appreciation to the guest. This could be a Cornell Tech tee shirt or anything else the team considers a nice small gift.
+
+* At the end of the Conversation, the MC should thank the guest for joining us for a Conversation in the Studio and ask for a round of applause from the audience.
