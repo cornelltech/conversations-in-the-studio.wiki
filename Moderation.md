@@ -16,6 +16,6 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * When there are about ten minutes left of the Conversation, the MC should tell the audience that it is almost time to share takeaways, and should explain to the guest what this means. The MC should first call on their teammate who volunteered to share first, next the audience plant who volunteered to share second, and then other teammates and audience members.
 
-* Near the end of the Conversation, someone on the team should present a token of appreciation to the guest. This could be a Cornell Tech tee shirt or anything else the team considers a nice small gift.
+* Near the end of the Conversation, someone on the team should present a token of appreciation to the guest. This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from J.)
 
-* At the end of the Conversation, the MC should thank the guest for joining us for a Conversation in the Studio and ask for a round of applause from the audience.
+* At the end of the Conversation, the MC should say that the Q&A period is over and that the guest is going to hang out in the Studio for 30 minutes for casual conversation. The MC should thank the guest very much for joining us for a Conversation in the Studio and ask for a round of applause from the audience.
