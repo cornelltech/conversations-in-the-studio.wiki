@@ -19,7 +19,7 @@ While the majority of questions should relate specifically to the unique experie
 * How did you end up have X role at Y company?
 * What role have mentors played in your career?
 * If you could do something in your startup or life over again, what would it be?
-* We are creating new products this semester as part of Company or Startup Projects. What's the best way to make progress on a new product within a one-semester timeframe?
+* We are creating new products this semester as part of Startup Studio. What's the best way to make progress on a new product within a one-semester timeframe?
 * If you could give your younger self any advice what would it be?
 * Are there particular areas of technology you'd like to see more research in?
 * When did you know you had achieved product/market fit, and how did your experience change before and after?
