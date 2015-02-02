@@ -10,6 +10,8 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * One person on the team should volunteer to be the first person to share a takeaway during that segment of the Conversation. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share.
 
+* The team should get to the Studio about 30 minutes before the Conversation to set up the furniture. (A staff member will be there to advise on the configuration.) This is part of the end-to-end experience of executing a great Conversation.
+
 * The team should wait in the "open" Green Room in the Studio about 10 minutes before the Conversation. The instructor will meet the guest at the front door, escort the guest to the Green Room, and introduce the guest to the team. The guest and team will hang out in the Green Room before heading on stage.
 
 * While moderating, do NOT turn off the microphone. Having said that, everyone will turn off the microphone. Therefore, when someone hands you the microphone, always make sure that it is on.
