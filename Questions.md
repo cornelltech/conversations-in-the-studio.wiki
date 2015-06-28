@@ -24,3 +24,5 @@ While the majority of questions should relate specifically to the unique experie
 * Are there particular areas of technology you'd like to see more research in?
 * When did you know you had achieved product/market fit, and how did your experience change before and after?
 * What question do you wish we would ask you?
+* Are you involved in philanthropy?
+* In what ways do you give back to your community?
