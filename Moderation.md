@@ -1,6 +1,6 @@
 Moderating teams should generally follow the advice below to help ensure a successful Conversation:
 
-* Everyone on the team should plan to speak at least once. One simple strategy is for everyone to come prepared with a few "go-to" questions and to take turns asking questions. However, in practice, the questioning does not always go as planned, so be mindful of each other's participation and share the opportunity to participate. 
+* Everyone on the team should plan to speak at least once. One simple strategy is for everyone to come prepared with a few "go-to" questions and to take turns asking questions. However, in practice, the questioning does not always go as planned, so be mindful of each other's participation and share the opportunity to participate. Additionally, it is helpful to arrange a few plants in the audience to be prepared to ask questions. This strategy will kick start audience participation in the conversation.
 
 * If anyone thinks of a new question or followup question during the Conversation that is better than their prepared questions, change to the new question. Try to keep the conversation natural and connected rather than a sequence of unrelated questions. If there is an opportunity to ask a fantastic followup question, take that opportunity rather than waiting for "your turn".
 
