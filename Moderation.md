@@ -16,8 +16,10 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * While moderating, do NOT turn off the microphone. Having said that, everyone will turn off the microphone. Therefore, when someone hands you the microphone, always make sure that it is on.
 
-* When there are about ten minutes left of the Conversation, the MC should tell the audience that it is almost time to share takeaways, and should explain to the guest what this means. The MC should first call on their teammate who volunteered to share first, next the audience plant who volunteered to share second, and then other teammates and audience members.
+* Moderate Q&A for about 60 minutes.
 
-* Near the end of the Conversation, someone on the team should present a token of appreciation to the guest, saying, "We have one more takeaway for you". This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from J.)
+* After Q&A, the MC should tell the audience that it is time to share takeaways, and should explain to the guest what this means. The MC should first call on their teammate who volunteered to share first, next the audience plant who volunteered to share second, and then other teammates and audience members. Normally takeaways take about 10 minutes.
 
-* At the end of the Conversation, the MC should say that the Q&A period is over and that the guest is going to hang out in the Studio for 30 minutes for casual conversation. The MC should thank the guest very much for joining us for a Conversation in the Studio and ask for a round of applause from the audience.
+* After the takeaways, someone on the team should present a token of appreciation to the guest, saying, "We have one more takeaway for you". This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from J.)
+
+* At the end of the Conversation, the MC should say that the Conversation is over and that the guest is going to hang out in the Studio a bit longer for casual conversation. The MC should thank the guest very much for joining us for a Conversation in the Studio and ask for a round of applause from the audience.
