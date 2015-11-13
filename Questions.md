@@ -1,4 +1,6 @@
-While the majority of questions should relate specifically to the unique experiences of each guest, the following general questions can be asked of most guests or used as inspiration for more specific questions:
+While the majority of questions should relate specifically to the unique experiences of each guest, the following general questions can be asked of most guests or used as inspiration for more specific questions. 
+
+A general rule is to avoid asking questions whose answers could be found using Google! Conversations in the Studio is an opportunity for intimate and honest discussion that is rare in public forums.
 
 * What convinced you to get started on your current project or venture?
 * How do you invent or discover your new ideas?
