@@ -28,3 +28,7 @@ A general rule is to avoid asking questions whose answers could be found using G
 * What question do you wish we would ask you?
 * Are you involved in philanthropy?
 * In what ways do you give back to your community?
+* What is your favorite app?
+* What was your thought process behind X?
+* How did you get into X?
+* What weird pastime or hobby do you have?
