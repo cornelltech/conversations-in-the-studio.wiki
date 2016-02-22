@@ -23,3 +23,5 @@ Moderating teams should generally follow the advice below to help ensure a succe
 * After the takeaways, someone on the team should present a token of appreciation to the guest, saying, "We have one more takeaway for you". This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from J.)
 
 * At the end of the Conversation, the MC should say that the Conversation is over and that the guest is going to hang out in the Studio a bit longer for casual conversation. The MC should thank the guest very much for joining us for a Conversation in the Studio and ask for a round of applause from the audience.
+
+* After the Conversation and before the guest leaves, one of the moderators should take a Polaroid of the guest for the picture wall and ask the guest to sign it at the bottom. (You can pick up the camera from J.)
