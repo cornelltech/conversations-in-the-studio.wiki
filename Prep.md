@@ -9,6 +9,4 @@ In order to prepare the audience for the Conversation, on the Monday before the 
 
 The Sli.do Q&A link is for the student audience to propose and up-vote questions *before* class, not during class. Use event code #Convo[1-10][Fall|Spring][year].
 
-Given the limited number of audience questions that can be asked during the Conversation, the use of Sli.do makes it possible for all students to propose excellent questions, and easier to surface the best questions (via up-voting) during the Conversation so that the quality of audience questions is not just "random".
-
-It is up to the moderating students to decide which of the Sli.do questions to include in the Conversation. When a question from Sli.do is included, the MC should call on the student who proposed the question so that they can ask the guest themselves.
+Given the limited number of audience questions that can be asked during the Conversation, the use of Sli.do makes it possible for all students to propose excellent questions, and easier to surface the best questions (via up-voting) so that the quality of audience questions is not just who is randomly called upon. It is up to the moderating students to decide which of the Sli.do questions to include in the Conversation.
