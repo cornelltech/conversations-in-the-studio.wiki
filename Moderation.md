@@ -8,6 +8,8 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * One person on the team should volunteer to be the MC. The MC is responsible for calling on teammates and audience members who have their hands raised to ask questions. The MC is also responsible for keeping the conversation going, and should always be prepared with a question should no one else have one.
 
+* At the very beginning of the Converstaion
+
 * The MC should also have in hand any questions pulled from the Sli.do Q&A. For these questions, the MC should call on the student who proposed the question so that they can ask the guest themselves.
 
 * One person on the team should volunteer to be the first person to share a takeaway during that segment of the Conversation. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share.
