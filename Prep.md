@@ -4,9 +4,5 @@ In order to prepare the audience for the Conversation, on the Monday before the 
 * What they are currently up to
 * Some related links to check out, if any (e.g., if it's an artist, links to some of their work)
 * Areas of pertinent questions to think about before Friday
-* A [Sli.do Q&A](https://www.sli.do/home) link to solicit questions (see below)
+* A request for any specific question or topic ideas (given the limited number of audience questions that can be asked during the Conversation, ask your classmates ahead of time for any questions or topics they would like you to raise during the Conversation)
 * A statement of excitement for the Conversation!
-
-The Sli.do Q&A link is for the student audience to propose and up-vote questions *before* class, not during class. Use event code #Convo[1-10][Fall|Spring][year].
-
-Given the limited number of audience questions that can be asked during the Conversation, the use of Sli.do makes it possible for all students to propose excellent questions, and easier to surface the best questions (via up-voting) so that the quality of audience questions is not just who is randomly called upon. It is up to the moderating students to decide which of the Sli.do questions to include in the Conversation.
