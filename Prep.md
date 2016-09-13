@@ -1,4 +1,4 @@
-In order to prepare the audience for the Conversation, on the Monday before the Conversation, moderating students must send a short email to the entire class that includes:
+In order to prepare the audience for the Conversation, on the Monday before the Conversation, moderating students must send a short email to the entire campus (i.e., the email list that goes to all students, faculty, and staff) that includes:
 
 * A brief bio of the guest
 * What they are currently up to
