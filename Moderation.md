@@ -10,7 +10,7 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * At the very beginning of the Conversation, the MC should remind the audience that this a closed-door Conversation: no recordings are allowed, nor is it allowed to share over social media any specific quotes from the guest—but it is OK to share general statements about the Conversation.
 
-* The MC should also have in hand any questions pulled from the Sli.do Q&A. For these questions, the MC should call on the student who proposed the question so that they can ask the guest themselves.
+* Time the rapid-fire questions to be in the middle of the Q&A after a particularly heavy answer in order to restore the positive vibe of the room (i.e., don't wait to do them right before the takeaways, which are also fast-paced.)
 
 * One person on the team should volunteer to be the first person to share a takeaway during that segment of the Conversation. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share.
 
@@ -24,7 +24,7 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * After Q&A, the MC should tell the audience that it is time to share takeaways, and should explain to the guest what this means. The MC should first call on their teammate who volunteered to share first, next the audience plant who volunteered to share second, and then other teammates and audience members. Normally takeaways take about 10 minutes.
 
-* After the takeaways, someone on the team should present a token of appreciation to the guest, saying, "We have one more takeaway for you". This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from J.)
+* Immediately after the takeaways, someone on the team should present a token of appreciation to the guest, saying, "We have one more takeaway for you". This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from J.)
 
 * At the end of the Conversation, the MC should say that the Conversation is over and that the guest is going to hang out in the Studio a bit longer for casual conversation. The MC should thank the guest very much for joining us for a Conversation in the Studio and ask for a round of applause from the audience.
 
