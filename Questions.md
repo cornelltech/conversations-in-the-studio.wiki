@@ -2,9 +2,7 @@ While the majority of questions should relate specifically to the unique experie
 
 A general rule is to avoid asking questions whose answers could be found using Google! Conversations in the Studio is an opportunity for intimate and honest discussion that is rare in public forums.
 
-Questions should be a mix of professional and personal questions. Asking personal questions keeps the tone conversational, engaged, and authentic, whereas asking too many professional questions in a row (especially professional questions the guest is probably often asked) tends to de-energize the guest and prompt routine soundbites.
-
-Also check the Sli.do Q&A to see if the student audience has proposed and up-voted excellent questions.
+Questions should be a mix of professional and personal questions. Asking personal questions keeps the tone conversational, engaged, honest, and authentic, whereas asking too many professional questions in a row (especially professional questions the guest is probably often asked) tends to de-energize the guest and prompt routine soundbites. This is the secret formula to a great Conversation.
 
 * What convinced you to get started on your current project or venture?
 * How do you invent or discover your new ideas?
