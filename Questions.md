@@ -34,3 +34,22 @@ Questions should be a mix of professional and personal questions. Asking persona
 * What was your thought process behind X?
 * How did you get into X?
 * What weird pastime or hobby do you have?
+
+We also have a tradition, inherited from James Lipton's Inside the Actors Studio, of asking a set of ten rapid-fire questions, known as the [Pivot Questionnaire](https://senselist.com/2006/09/06/the-questionnaires-of-james-lipton-bernard-pivot-and-marcel-proust/):
+
+* What is your favorite word?
+* What is your least favorite word?
+* What turns you on creatively, spiritually or emotionally?
+* What turns you off?
+* What is your favorite curse word?
+* What sound or noise do you love?
+* What sound or noise do you hate?
+* What profession other than your own would you like to attempt?
+* What profession would you not like to do?
+* If Heaven exists, what would you like to hear God say when you arrive at the Pearly Gates?
+
+Feel free to experiment to substitute variations on these questions while maintaining their spirit. For example:
+
+* What is your superpower?
+* What is your kryptonite?
+* What song is the soundtrack to your life?
