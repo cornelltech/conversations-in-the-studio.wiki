@@ -10,9 +10,9 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * At the very beginning of the Conversation, the MC should remind the audience that this a closed-door Conversation: no recordings are allowed, nor is it allowed to share over social media any specific quotes from the guest—but it is OK to share general statements about the Conversation.
 
-* Time the rapid-fire questions to be in the middle of the Q&A after a particularly heavy answer in order to restore the positive vibe of the room (i.e., don't wait to do them right before the takeaways, which are also fast-paced.)
+* The MC and team are responsible for the energy of the Conversation. In order to keep the Conversation informal, intimate, and engaged, be sure to balance professional and personal questions, avoid common (Google-able) questions that often shift guests into soundbite mode, and balance moderator and audience questions. Also, time the rapid-fire questions to be in the middle of the Q&A after a particularly heavy answer in order to restore the informal vibe of the room (i.e., don't wait to do them right before the takeaways, which are also fast-paced.)
 
-* One person on the team should volunteer to be the first person to share a takeaway during that segment of the Conversation. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share.
+* One person on the team should volunteer to be the first person to share a takeaway during that segment of the Conversation. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share. Exhaust all takeaways from the audience, even if time is running is over; takeaways are critical to close the loop with the guest.
 
 * The team should get to the Studio about 30 minutes before the Conversation to set up the furniture. (A staff member will be there to advise on the configuration.) This is part of the end-to-end experience of executing a great Conversation.
 
