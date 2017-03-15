@@ -22,6 +22,8 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * While moderating, do NOT turn off the microphone. Having said that, everyone will turn off the microphone. Therefore, when someone hands you the microphone, always make sure that it is on.
 
+* Make sure that questioners from the audience always use the microphone—even if the questioner claims to have a loud voice, or even if the guest says they can hear them, many people in the audience will not hear them clearly.
+
 * Moderate Q&A for about 60 minutes.
 
 * After Q&A, the MC should tell the audience that it is time to share takeaways, and should explain to the guest what this means. The MC should first call on their teammate who volunteered to share first, next the audience plant who volunteered to share second, and then other teammates and audience members. Normally takeaways take about 10 minutes.
