@@ -14,22 +14,18 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * The rapid-fire questions work best if only person asks all of the questions, so that no time or energy is lost passing the microphone. Also, be sure to announce both the start and the end of the rapid-fire questions so that the guest is clear about when the special format starts and ends.
 
-* One person on the team should volunteer to be the first person to share a takeaway during that segment of the Conversation. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share. Exhaust all takeaways from the audience, even if time is running is over; takeaways are critical to close the loop with the guest.
-
-* The team should get to the Studio about 30 minutes before the Conversation to set up the furniture. (A staff member will be there to advise on the configuration.) This is part of the end-to-end experience of executing a great Conversation.
-
-* The team should wait in the "open" Green Room in the Studio about 10 minutes before the Conversation. The instructor will meet the guest at the front door, escort the guest to the Green Room, and introduce the guest to the team. The guest and team will hang out in the Green Room before heading on stage.
+* The team should wait in the "Green Room" (Studio 141) about 15 minutes before the Conversation. The instructor will meet the guest at the front door, escort the guest to the Green Room, and introduce the guest to the team. The guest and team will hang out in the Green Room before heading on stage.
 
 * While moderating, do NOT turn off the microphone. Having said that, everyone will turn off the microphone. Therefore, when someone hands you the microphone, always make sure that it is on.
 
 * Make sure that questioners from the audience always use the microphone—even if the questioner claims to have a loud voice, or even if the guest says they can hear them, many people in the audience will not hear them clearly.
 
-* Moderate Q&A for about 60 minutes.
+* Moderate Q&A for about 45 minutes.
 
-* After Q&A, the MC should tell the audience that it is time to share takeaways, and should explain to the guest what this means. The MC should first call on their teammate who volunteered to share first, next the audience plant who volunteered to share second, and then other teammates and audience members. Normally takeaways take about 10 minutes.
+* After Q&A, the MC should tell the audience that it is time to share "takeaways", and should explain to the guest what this means: "we will now share with you our key takeaways from this awesome Conversation". One person on the team should volunteer to be the first person to share a takeaway. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share. Exhaust all takeaways from the audience, even if time is running is over; takeaways are critical to close the loop with the guest. Normally takeaways take about 10 minutes.
 
 * Immediately after the takeaways, someone on the team should present a token of appreciation to the guest, saying, "We have one more takeaway for you". This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from J.)
 
-* At the end of the Conversation, the MC should say that the Conversation is over and that the guest is going to hang out in the Studio a bit longer for casual conversation. The MC should thank the guest very much for joining us for a Conversation in the Studio and ask for a round of applause from the audience.
+* At the end of the Conversation, the MC should say that the Conversation is over and that the guest is going to hang out in the Studio a bit longer for casual conversation. The MC should thank the guest very much for joining us for a Conversation in the Studio and ask for a final round of applause from the audience.
 
-* After the Conversation and before the guest leaves, one of the moderators should take a Polaroid of the guest for the picture wall and ask the guest to sign it at the bottom. (You can pick up the camera from J.)
+* After the Conversation and before the guest leaves, one of the moderators should take a Polaroid of the guest for the picture wall and ask the guest to sign it at the bottom. (You can pick up the camera from Khoa.)
