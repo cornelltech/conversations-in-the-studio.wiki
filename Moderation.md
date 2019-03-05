@@ -24,7 +24,7 @@ Moderating teams should generally follow the advice below to help ensure a succe
 
 * After Q&A, the MC should tell the audience that it is time to share "takeaways", and should explain to the guest what this means: "we will now share with you our key takeaways from this awesome Conversation". One person on the team should volunteer to be the first person to share a takeaway. Additionally, it is helpful to arrange one plant in the audience to be the second person to share a takeaway. This strategy will create enough time for other audience members to think about what they will share. Exhaust all takeaways from the audience, even if time is running is over; takeaways are critical to close the loop with the guest. Normally takeaways take about 10 minutes.
 
-* Immediately after the takeaways, someone on the team should present a token of appreciation to the guest, saying, "We have one more takeaway for you". This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from J.)
+* Immediately after the takeaways, someone on the team should present a token of appreciation to the guest, saying, "We have one more takeaway for you". This could be a Cornell Tech t-shirt or anything else the team considers a nice small gift. (You can pick up a t-shirt from the Studio team.)
 
 * At the end of the Conversation, the MC should say that the Conversation is over and that the guest is going to hang out in the Studio a bit longer for casual conversation. The MC should thank the guest very much for joining us for a Conversation in the Studio and ask for a final round of applause from the audience.
 
