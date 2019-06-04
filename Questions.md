@@ -1,4 +1,6 @@
-Questions should be a mix of professional and personal questions. Asking personal questions keeps the tone conversational, engaged, honest, and authentic, whereas asking too many professional questions in a row (especially professional questions the guest is probably often asked) tends to de-energize the guest and prompt routine soundbites. Always kick off the Conversation with an unexpected personal question to quickly establish an intimate and closed-door setting. In the middle of the Conversation, break up a string of professional questions with a personal question that makes everyone laugh to re-establish humanity. This is the secret formula to a great Conversation!
+Questions should be a mix of professional and personal questions. Asking personal questions keeps the tone conversational, engaged, honest, and authentic, whereas asking too many professional questions in a row (especially professional questions the guest is probably often asked) tends to de-energize the guest and prompt routine soundbites. 
+
+**Always kick off the Conversation with an unexpected personal question to quickly establish an intimate and closed-door setting.** In the middle of the Conversation, break up a string of professional questions with a personal question that makes everyone laugh to re-establish humanity. This is the secret formula to a great Conversation!
 
 A general rule is to avoid asking questions whose answers could be found using Google! Conversations in the Studio is an opportunity for "real" discussion that is rare in public forums.
 
@@ -38,7 +40,7 @@ While the majority of questions should relate specifically to the unique experie
 * How did you get into X?
 * You transitioned from X role to Y role to Z role—what was that journey like?
 
-We also have a tradition, inherited from James Lipton's Inside the Actors Studio, of asking a set of ten rapid-fire questions, known as the [Pivot Questionnaire](https://senselist.com/2006/09/06/the-questionnaires-of-james-lipton-bernard-pivot-and-marcel-proust/):
+**We also have a tradition, inherited from James Lipton's Inside the Actors Studio, of asking a set of ten rapid-fire questions, known as the [Pivot Questionnaire](https://senselist.com/2006/09/06/the-questionnaires-of-james-lipton-bernard-pivot-and-marcel-proust/):**
 
 * What is your favorite word?
 * What is your least favorite word?
